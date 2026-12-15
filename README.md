@@ -1,6 +1,6 @@
 # Heleket invoice — no account, no key
 
-A Heleket invoice on this archived legacy build is a payment link made from an amount: no registration, no API key, no identity check on either side. The entry is [`https://heleket-invoice-archive.net/?mode=admin`](https://heleket-invoice-archive.net/?mode=admin) — an amount in USD goes in, a USDT (TRC-20) payment link comes out, and the card that opens tracks the payment by itself.
+A Heleket invoice on this archived legacy build is a payment link made from an amount: no registration, no API key, no identity check on either side. The entry is [`https://heleket-invoice-archive.net/?mode=admin`](https://heleket-invoice-archive.net/?mode=admin) — an amount in USD goes in, a TRC20 payment link comes out — USDT on the TRC-20 network — and the card that opens tracks the payment by itself.
 
 ## Three steps
 
